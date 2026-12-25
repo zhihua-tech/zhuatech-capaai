@@ -1,5 +1,9 @@
 [简体中文](README.md) | **English**
 
+## CAPAAI · Period-to-period exception review
+
+On `/operations.html`, evaluate a batch, pin it, edit the current inputs and evaluate again. Compare by case-insensitive ID and export filtered metric changes as CSV. A missing row is not a resolution. Authenticated POST `/api/operations-review/movement` takes two evaluation inputs (baseline, current), re-evaluates both under the installed rules and never writes business data. Combined limit: 256 KiB, subject to parser limits. Baselines are held only in page memory.
+
 ## Functional update: CAPA before-and-after effectiveness check
 
 Compares observed pre/post corrective-action defect rates against sample and improvement targets without claiming statistical causality or automatically closing cases. Signed-in users can edit inputs and export real computed results. See [API, examples and limitations](docs/AI_OPERATIONS_UPGRADE_20261023.md). No external model calls or automatic business changes; existing licensing and contacts remain unchanged.
